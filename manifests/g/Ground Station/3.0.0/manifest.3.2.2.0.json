@@ -37,7 +37,7 @@
     "Installer": {
         "URL": "https://github.com/daleghent/nina-ground-station/releases/download/3.2.2.0/DaleGhent.NINA.GroundStation.3.2.2.0.zip",
         "Type": "ARCHIVE",
-        "Checksum": "7F4B5EAD4BDEAF81CBA89120DAC5FCA80879AA68DAF3F19148182F34631593D3",
+        "Checksum": "CC9E2322EDC4AFE3134CD060FE6FAB6EED5CEAD680FF9FAFBE875CF777FE1F35",
         "ChecksumType": "SHA256"
     }
 }
