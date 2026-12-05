@@ -1,0 +1,42 @@
+{
+    "Name": "dimiastro",
+    "Identifier": "a703b6e6-5ba9-42e3-87c2-cc9eee2d294a",
+    "Version": {
+        "Major": "0",
+        "Minor": "2",
+        "Patch": "1",
+        "Build": "0"
+    },
+    "Author": "Di Miceli",
+    "Homepage": "https://dimiastro.com",
+    "Repository": "https://github.com/dimiceli/dimiastro-nina",
+    "License": "MPL-2.0",
+    "LicenseURL": "https://www.mozilla.org/en-US/MPL/2.0/",
+    "ChangelogURL": "https://github.com/dimiceli/dimiastro-nina/blob/main/CHANGELOG.md",
+    "Tags": [
+        "Framing",
+        "Planning",
+        "Targets",
+        "Mosaic",
+        "Sequencer"
+    ],
+    "MinimumApplicationVersion": {
+        "Major": "3",
+        "Minor": "2",
+        "Patch": "0",
+        "Build": "9001"
+    },
+    "Descriptions": {
+        "ShortDescription": "Import the targets you planned on dimiastro.com into N.I.N.A.: framing, rotation and mosaic panels, or your own sequence templates.",
+        "LongDescription": "Plan on dimiastro.com (what to image tonight with your gear, framing, rotation, mosaics), then bring your target list into N.I.N.A.\n\nConnect with a personal API key (dimiastro.com, account menu, API keys), pick a target and send it to the framing assistant with its center, rotation and mosaic panels, or pour it into one of your advanced sequence templates: each target of the template gets the target's center and rotation, or the mosaic panel you choose for it, and the sequence opens in the advanced sequencer.",
+        "FeaturedImageURL": "https://dimiastro.com/brand/icon-192.png",
+        "ScreenshotURL": "https://raw.githubusercontent.com/dimiceli/dimiastro-nina/main/docs/framing.png",
+        "AltScreenshotURL": "https://raw.githubusercontent.com/dimiceli/dimiastro-nina/main/docs/panel.png"
+    },
+    "Installer": {
+        "URL": "https://github.com/dimiceli/dimiastro-nina/releases/download/v0.2.1/Dimiastro.Nina.dll",
+        "Type": "DLL",
+        "Checksum": "6C1588AC3CC3744E788FA931C7076B156F030C3B5EC3FEEECD0F417E0459DB53",
+        "ChecksumType": "SHA256"
+    }
+}
