@@ -1,0 +1,23 @@
+{
+  "Name": "Mode Debutant",
+  "Identifier": "3d87e151-d363-4708-bce9-5db3356abccc",
+  "Author": "Tom S",
+  "License": "MPL-2.0",
+  "LicenseURL": "https://www.mozilla.org/en-US/MPL/2.0/",
+  "Repository": "https://github.com/TSpwn/ModeDebutant",
+  "Homepage": "https://github.com/TSpwn/ModeDebutant",
+  "ChangelogURL": "https://github.com/TSpwn/ModeDebutant/releases",
+  "Tags": ["beginner", "debutant", "polar alignment", "sequencer", "simplifie"],
+  "Version": { "Major": "0", "Minor": "9", "Patch": "1", "Build": "0" },
+  "MinimumApplicationVersion": { "Major": "3", "Minor": "2", "Patch": "0", "Build": "9001" },
+  "Installer": {
+    "URL": "https://github.com/TSpwn/ModeDebutant/releases/download/v0.9.1/ModeDebutant.dll",
+    "Type": "DLL",
+    "Checksum": "D23FB35DE41FBD1A2E1E27C7D21779FAD19C69170C21EFDA211B902550FB8899",
+    "ChecksumType": "SHA256"
+  },
+  "Descriptions": {
+    "ShortDescription": "Astrophotography without the jargon (English / Français): guided polar alignment (TPPA), a 3-setting sequencer and a step-by-step evening window.",
+    "LongDescription": "Beginner panels for the Imaging tab, in English or French.\n\n1. SIMPLIFIED POLAR ALIGNMENT (needs the Three Point Polar Alignment plugin): starts the measurement in one click, then turns the numbers into physical instructions - which bolt to turn and which way - and tells you what the remaining error means in pixels of trailing.\n\n2. SIMPLIFIED SEQUENCER: type a target name, set number of photos, exposure and gain, press GO. The plugin builds a real advanced-sequencer sequence and follows it: real photo count, time left, quality verdict, automatic darks, HTML night report, phone alerts (ntfy).\n\n3. MA SOIREE: a separate window that walks through the whole evening step by step and drives both panels.\n\nDeveloped with AI assistance (Claude); maintained by the author."
+  }
+}
