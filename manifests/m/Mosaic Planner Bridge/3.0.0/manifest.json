@@ -4,7 +4,7 @@
     "Version": {
         "Major": "0",
         "Minor": "2",
-        "Patch": "7",
+        "Patch": "8",
         "Build": "0"
     },
     "Author": "dgsgc",
@@ -12,7 +12,7 @@
     "Repository": "https://github.com/dgsgc/astro-target-planner",
     "License": "MIT",
     "LicenseURL": "https://github.com/dgsgc/astro-target-planner/blob/main/LICENSE",
-    "ChangelogURL": "https://github.com/dgsgc/astro-target-planner/releases/tag/nina-v0.2.7",
+    "ChangelogURL": "https://github.com/dgsgc/astro-target-planner/releases/tag/nina-v0.2.8",
     "Tags": [
         "Target Scheduler",
         "Mosaic",
@@ -26,15 +26,15 @@
     },
     "Descriptions": {
         "ShortDescription": "Lets the Astro Target Planner add targets and mosaics to Target Scheduler over your network.",
-        "LongDescription": "Plan targets and mosaics in the free [Astro Target Planner](https://astroimagingtools.com/astro-target-planner/) during the day, then send them straight into Target Scheduler when the rig is on: no retyping coordinates, no Framing Assistant, no import files.\n\nEach planned target becomes a Target Scheduler project. A mosaic becomes a mosaic project with one target per panel, at the panel's position and angle, and the planner's exposure lines become exposure plans by filter.\n\n## How it works\n* From a browser, the planner opens this plugin's own Add page on the N.I.N.A. PC (http://<PC>:1891/add) with the plan in the link. You check the targets, the project and the filters there, then press Add. A clear result shows when the targets are in.\n* Filter names don't have to match: the planner's L, R, G, B, Ha, SII and OIII are matched to your filters (H, H-Alpha, O3, Lum, Grn...) and you confirm or choose them. Choices are remembered.\n\n## Safe for your data\n* It only adds: nothing already in Target Scheduler is changed or deleted, and sequences and equipment are never touched.\n* The Target Scheduler database is backed up before every send (newest 10 kept), and each send is one transaction.\n* It refuses to write to a Target Scheduler database version it hasn't been checked against.\n* It answers only computers on the local network, Tailscale or the PC itself (port 1891), refuses requests from other web sites, and has no password: don't forward the port to the internet.\n* Switch it off, or change its port, on its page in N.I.N.A.'s plugin list.\n\nNeeds the Target Scheduler plugin (tested with 5.9; 5.10 and 5.11 use the same database).\n\nInstructions and troubleshooting: [README](https://github.com/dgsgc/astro-target-planner/tree/main/nina-plugin). Source: [GitHub](https://github.com/dgsgc/astro-target-planner). MIT licence.",
+        "LongDescription": "Plan targets and mosaics in the free [Astro Target Planner](https://astroimagingtools.com/astro-target-planner/) during the day, then send them straight into Target Scheduler when the rig is on: no retyping coordinates, no Framing Assistant, no import files.\n\nEach planned target becomes a Target Scheduler project. A mosaic becomes a mosaic project with one target per panel, at the panel's position and angle, and the planner's exposure lines become exposure plans by filter.\n\n## How it works\n* From a browser, the planner opens this plugin's own Add page on the N.I.N.A. PC (http://<PC>:1891/add) with the plan in the link. You check the targets, the project and the filters there, then press Add. A clear result shows when the targets are in.\n* Filter names don't have to match: the planner's L, R, G, B, Ha, SII and OIII are matched to your filters (H, H-Alpha, O3, Lum, Grn...) and you confirm or choose them. Choices are remembered.\n\n## Safe for your data\n* It only adds: nothing already in Target Scheduler is changed or deleted, and sequences and equipment are never touched.\n* The Target Scheduler database is backed up before every send (newest 10 kept; nothing is added if the drive has no room for the copy), and each send is one transaction.\n* It refuses to write to a Target Scheduler database version it hasn't been checked against.\n* It answers only computers on the local network, Tailscale or the PC itself (port 1891), refuses requests from other web sites, and has no password: don't forward the port to the internet.\n* Switch it off, or change its port, on its page in N.I.N.A.'s plugin list.\n\nNeeds the Target Scheduler plugin (tested with 5.9; 5.10 and 5.11 use the same database).\n\nInstructions and troubleshooting: [README](https://github.com/dgsgc/astro-target-planner/tree/main/nina-plugin). Source: [GitHub](https://github.com/dgsgc/astro-target-planner). MIT licence.",
         "FeaturedImageURL": "https://raw.githubusercontent.com/dgsgc/astro-target-planner/main/src/icon-512.png",
         "ScreenshotURL": "https://raw.githubusercontent.com/dgsgc/astro-target-planner/main/docs/screenshots/send/nina-add-page.jpg",
         "AltScreenshotURL": "https://raw.githubusercontent.com/dgsgc/astro-target-planner/main/docs/screenshots/plan-a-mosaic.jpg"
     },
     "Installer": {
-        "URL": "https://github.com/dgsgc/astro-target-planner/releases/download/nina-v0.2.7/MosaicPlannerBridge.dll",
+        "URL": "https://github.com/dgsgc/astro-target-planner/releases/download/nina-v0.2.8/MosaicPlannerBridge.dll",
         "Type": "DLL",
-        "Checksum": "921FC450234A822DFED008296AED88B15D213EB4FB7153C12E70E7DCEA9FD424",
+        "Checksum": "3B84C5E65167F0C75CA5A0963E15DCAF2D122232D3AFF52598CC4805BDB8035D",
         "ChecksumType": "SHA256"
     }
 }
