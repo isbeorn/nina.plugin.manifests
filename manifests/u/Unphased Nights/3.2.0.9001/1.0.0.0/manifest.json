@@ -1,0 +1,47 @@
+{
+  "Name": "Unphased Nights",
+  "Identifier": "09572065-E196-4DBA-B954-48F84B351DD1",
+  "Version": {
+    "Major": "1",
+    "Minor": "0",
+    "Patch": "0",
+    "Build": "0"
+  },
+  "Author": "zakky2k",
+  "Homepage": "https://github.com/zakky2k/unphased-nights-plugin-release",
+  "Repository": "https://github.com/zakky2k/unphased-nights-plugin-release",
+  "License": "MPL-2.0",
+  "LicenseURL": "https://www.mozilla.org/en-US/MPL/2.0/",
+  "ChangelogURL": "https://github.com/zakky2k/unphased-nights-plugin-release/releases/download/v1.0.0.0/UnphasedNina.1.0.0.0-notes.md",
+  "Tags": [
+    "night planning",
+    "planner",
+    "sun",
+    "moon",
+    "twilight",
+    "altitude",
+    "ephemeris",
+    "chart",
+    "dockable"
+  ],
+  "MinimumApplicationVersion": {
+    "Major": "3",
+    "Minor": "2",
+    "Patch": "0",
+    "Build": "9001"
+  },
+  "Descriptions": {
+    "ShortDescription": "Plan observing nights with interactive altitude charts in Night Planner, and explore the Moon with maps and NASA imagery in Lunar Atlas.",
+    "LongDescription": "# Unphased Nights\r\nA dockable Imaging panel for N.I.N.A.\r\n\r\n- Night Planner helps astrophotographers visualise observing conditions across consecutive nights.\r\n- Lunar Atlas shows the Moon's appearance from the selected observatory at a chosen time with accurately rendered shadows.\r\n\r\nBy combining solar altitude, lunar altitude, Moon phase and twilight periods in a single interactive chart, the planner provides a clear and intuitive overview of the astronomical conditions that influence nighttime imaging.\r\n\r\nSwitch between Night Planner to compare observing nights and Lunar Atlas to explore the Moon at the selected time.\r\n\r\n## Night Planner\r\n\r\n- Dynamic altitude chart for combined solar, lunar, planetary and deep-sky paths through the sky.\r\n- Colour-coded daylight, twilight and astronomical darkness periods.\r\n- Nighttime duration and astronomical darkness summaries.\r\n- Lunar culmination and illumination indicators.\r\n- Adjustable single-night and multi-night views.\r\n- Integrated calendar with date navigation and instant return to tonight.\r\n- Interactive time scrubber for inspecting conditions at specific times.\r\n- Up to ten displayed deep-sky targets, with All and Reset controls for target and planet overlays.\r\n- Custom horizon clearance along one selected object's path.\r\n- Experimental lunar occultation alerts for displayed planets and single stars, and optional deep-sky proximity alerts. Find next searches up to 90 days ahead.\r\n\r\n## Lunar Atlas\r\n\r\n- Switch between a vector map and a NASA photograph with lighting and terrain shadows, and between Horizon Up and Moon North Up.\r\n- Zoom and pan to explore named lunar features, landing sites, and optional detailed crater outlines.\r\n- Inspect lunar coordinates, illumination, and phase for the selected observing time.\r\n- Use the vector globe and any prepared cache offline, or deploy your own maps through Unphased Atlas Cache Builder.\r\n\r\n## Display and customisation\r\n\r\nNight Planner and Lunar Atlas share the Display Palette control.\r\n\r\n- N.I.N.A. theme - a consistent appearance with the host application.\r\n- Night vision - a red-toned display designed for use at the telescope.\r\n- High contrast - enhanced visual distinction between chart elements.\r\n- Customise the Sun, Moon, and horizon traces in Night Planner, or the surface, mare, overlay, and grid colours in Lunar Atlas.\r\n- Night Planner's glyph style adds four styles of artwork for the Sun, Moon, planets and deep-sky object types.\r\n\r\n## Observatory location\r\n\r\n- Night Planner and Lunar Atlas use the observatory location from the active N.I.N.A. profile by default.\r\n- Set a manual location to plan from another site or view the Moon as it appears from there.\r\n\r\n## Astronomical calculations\r\n\r\nSolar and lunar ephemerides are calculated locally using the Astronomy Engine (CosineKitty/AstronomyEngine), based on the selected observing location.\r\n\r\n- Night Planner uses those positions to plot observing conditions.\r\n- Lunar Atlas uses the observing geometry to show the Moon's orientation and lighting.\r\n\r\n## Dock size\r\n\r\nUnphased Nights is designed for a larger viewport. Allow at least 640 x 400 logical pixels (DIP) for the dock itself with most groups closed. Use 1,100 x 700 or more to keep several groups open.\r\n\r\nControl groups start collapsed on first launch. Open any group to use it. Unphased restores your saved choices on subsequent launches.",
+    "FeaturedImageURL": "https://raw.githubusercontent.com/zakky2k/unphased-nights-plugin-release/main/assets/unphased-256.png",
+    "ScreenshotURL": "",
+    "AltScreenshotURL": ""
+  },
+  "Installer": {
+    "URL": "https://github.com/zakky2k/unphased-nights-plugin-release/releases/download/v1.0.0.0/UnphasedNina.1.0.0.0.zip",
+    "Type": "ARCHIVE",
+    "Checksum": "2DA0B135B7537A4156696430FA31A12CE2E986081DA0B5A2D9F457DEF5C3D7F0",
+    "ChecksumType": "SHA256"
+  },
+  "Channel": "Beta"
+}
