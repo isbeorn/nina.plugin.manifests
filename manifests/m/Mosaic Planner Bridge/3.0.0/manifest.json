@@ -4,7 +4,7 @@
     "Version": {
         "Major": "0",
         "Minor": "2",
-        "Patch": "9",
+        "Patch": "10",
         "Build": "0"
     },
     "Author": "dgsgc",
@@ -12,7 +12,7 @@
     "Repository": "https://github.com/dgsgc/astro-target-planner",
     "License": "MIT",
     "LicenseURL": "https://github.com/dgsgc/astro-target-planner/blob/main/LICENSE",
-    "ChangelogURL": "https://github.com/dgsgc/astro-target-planner/releases/tag/nina-v0.2.9",
+    "ChangelogURL": "https://github.com/dgsgc/astro-target-planner/releases/tag/nina-v0.2.10",
     "Tags": [
         "Target Scheduler",
         "Mosaic",
@@ -32,9 +32,9 @@
         "AltScreenshotURL": "https://raw.githubusercontent.com/dgsgc/astro-target-planner/main/docs/screenshots/plan-a-mosaic.jpg"
     },
     "Installer": {
-        "URL": "https://github.com/dgsgc/astro-target-planner/releases/download/nina-v0.2.9/MosaicPlannerBridge.dll",
+        "URL": "https://github.com/dgsgc/astro-target-planner/releases/download/nina-v0.2.10/MosaicPlannerBridge.dll",
         "Type": "DLL",
-        "Checksum": "59CBF95A98EF4D574042B9110555C8B6F0A0DEB2D24106C83BB0125C34684D51",
+        "Checksum": "502263592C962615B3CB4898DCCC594B94EDDADB46741BF0B659C8F8BBD80AA5",
         "ChecksumType": "SHA256"
     }
 }
