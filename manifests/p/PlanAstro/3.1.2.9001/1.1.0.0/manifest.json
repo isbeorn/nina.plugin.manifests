@@ -1,0 +1,44 @@
+{
+  "Name": "PlanAstro",
+  "Identifier": "fd400fc7-093c-4f75-94f4-fc6fda5683ad",
+  "Version": {
+    "Major": "1",
+    "Minor": "1",
+    "Patch": "0",
+    "Build": "0"
+  },
+  "Author": "PlanAstro",
+  "Homepage": "https://planastro.com",
+  "Repository": "https://github.com/PlanAstro/nina-plugin-planastro",
+  "License": "MIT",
+  "LicenseURL": "https://github.com/PlanAstro/nina-plugin-planastro/blob/main/LICENSE",
+  "ChangelogURL": "https://github.com/PlanAstro/nina-plugin-planastro/blob/main/CHANGELOG.md",
+  "Tags": [
+    "PlanAstro",
+    "Framing",
+    "Planning",
+    "Targets",
+    "Mosaic",
+    "Monitoring",
+    "Remote"
+  ],
+  "MinimumApplicationVersion": {
+    "Major": "3",
+    "Minor": "1",
+    "Patch": "2",
+    "Build": "9001"
+  },
+  "Descriptions": {
+    "ShortDescription": "Send framed targets from PlanAstro to N.I.N.A.",
+    "LongDescription": "Plan and frame a target in PlanAstro on your phone or computer, tap Send Target to N.I.N.A. or Send framing to N.I.N.A., and it arrives here.\r\n\r\n* Pair once with a 6-character code from PlanAstro (Menu > Connect NINA).\r\n* Sent targets appear in the PlanAstro inbox on this plugin's page, with coordinates, rotation, mosaic and rig.\r\n* Open any target in the Framing Assistant with one click, or let the plugin open new arrivals automatically.\r\n* N.I.N.A. Live: watch the running session in PlanAstro (the N.I.N.A. Live button on the sky chart): the latest frame with pinch-to-zoom, the exposure countdown, equipment status and where you are in the Simple or Advanced Sequencer. Works with Target Scheduler and other sequencer plugins. Read-only; turn it off on this page.\r\n\r\nThe plugin only makes outgoing HTTPS requests to planastro.com. Light frames never leave this PC; N.I.N.A. Live sends status and a small display copy of the latest frame. It opens no ports and stores its device token encrypted for your Windows user.",
+    "FeaturedImageURL": "",
+    "ScreenshotURL": "",
+    "AltScreenshotURL": ""
+  },
+  "Installer": {
+    "URL": "https://github.com/PlanAstro/nina-plugin-planastro/releases/download/v1.1.0.0/PlanAstro.NINA.zip",
+    "Type": "ARCHIVE",
+    "Checksum": "BA08C6A9E9D84E1D52FD18817CFAC37858796156EBAA4E7016A51AF482BA8978",
+    "ChecksumType": "SHA256"
+  }
+}
