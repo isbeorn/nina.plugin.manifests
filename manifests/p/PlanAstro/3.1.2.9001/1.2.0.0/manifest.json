@@ -38,7 +38,7 @@
   "Installer": {
     "URL": "https://github.com/PlanAstro/nina-plugin-planastro/releases/download/v1.2.0.0/PlanAstro.NINA.zip",
     "Type": "ARCHIVE",
-    "Checksum": "A922BCB3CC9DF82B7C1846AA84169379FB50C82B56526F0C627E211B7A446F95",
+    "Checksum": "17D8665EF2836AE0DFD29C5D2BDFFD2F5F758C81E4B7D26DF4015E041B6D8957",
     "ChecksumType": "SHA256"
   }
 }
