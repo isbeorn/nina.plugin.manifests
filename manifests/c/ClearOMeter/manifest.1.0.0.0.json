@@ -1,0 +1,43 @@
+{
+    "Name": "Clear-O-Meter",
+    "Identifier": "8d08d44b-c4fe-4b51-a2c1-acb1f5c3944a",
+    "Version": {
+        "Major": "1",
+        "Minor": "0",
+        "Patch": "0",
+        "Build": "0"
+    },
+    "Author": "Carl Björk (Elveteek Sàrl)",
+    "Homepage": "https://elveteek.ch/nina-plugins/clear-o-meter",
+    "Repository": "https://github.com/palmito9/Nina.ClearOMeter",
+    "License": "MPL-2.0",
+    "LicenseURL": "https://www.mozilla.org/en-US/MPL/2.0/",
+    "ChangelogURL": "https://github.com/palmito9/Nina.ClearOMeter/blob/main/CHANGELOG.md",
+    "Tags": [
+        "Sequencer",
+        "Weather",
+        "Forecast",
+        "Clouds",
+        "Safety",
+        "Condition"
+    ],
+    "MinimumApplicationVersion": {
+        "Major": "3",
+        "Minor": "2",
+        "Patch": "0",
+        "Build": "9001"
+    },
+    "Descriptions": {
+        "ShortDescription": "Starts, holds and stops imaging on the state of the sky: waits for a clear cloud forecast, then images for as long as your weather station sees a clear sky.",
+        "LongDescription": "Clear-O-Meter answers two questions for your sequence: **will it be clear tonight**, and **is it clear right now**.\r\n\r\n## Will it be clear? The forecast\r\n\r\nAn hourly cloud forecast for your site, from [Open-Meteo](https://open-meteo.com). By default the model is picked from your location; you can choose another in the options.\r\n\r\nA model gives a total cloud cover and three layers (low, mid, high). **Cloud cover to judge on** chooses which to use. *Low and mid* ignores high, thin cirrus, which a model can report as full cover while the sky is still good for imaging.\r\n\r\n## Is it clear right now? Your weather station\r\n\r\nYour weather device, connected in N.I.N.A.'s equipment tab (an AAG CloudWatcher for example), reads the sky. Choose to judge on its **sky temperature** or on its own **cloud cover**. The live state is only ever Clear, Cloudy or Overcast, and comes from the device alone: the forecast never overrides what the sky is doing.\r\n\r\nSky temperature is judged against what a clear sky reads. Set the clear and overcast temperatures by hand, or let Clear-O-Meter **calibrate**: every hour N.I.N.A. runs with the device connected, it stores the reading next to what the forecast said for that hour, learns what your sensor reads under a clear sky in any air, and judges each reading by how far above that it sits.\r\n\r\n## Sequencer\r\n\r\n- **Wait Until Clear Forecast** holds the sequence until the forecast shows enough clear hours, now or from the moment they start.\r\n- **Wait Until Clear** holds it until the weather device reads Clear.\r\n- **Loop While Clear**, **Not Clear**, **Cloudy**, **Overcast** keep a block running while the device reads that state, and stop it when it changes.\r\n- **Notify Conditions** and **Notify Forecast** send the current conditions, or the forecast for the night, to Discord.\r\n- **Wait for Time (Notify)** is N.I.N.A.'s Wait for Time, sending the conditions while it waits.\r\n\r\nNotifications go to a Discord channel through a webhook you set in the options.\r\n\r\n## Panels\r\n\r\n**Clear-O-Meter Forecast** shows the forecast for the night with the dark hours and the clear stretches. **Clear-O-Meter Live** shows the last readings against the clear, cloudy and overcast zones.\r\n\r\n## InfluxDB\r\n\r\nOptionally writes the forecast, the sky verdict, the hourly history and the calibration to InfluxDB for Grafana, next to the raw weather the InfluxDB Exporter plugin writes.",
+        "FeaturedImageURL": "https://github.com/palmito9/Nina.ClearOMeter/blob/main/images/ClearOMeter.png?raw=true",
+        "ScreenshotURL": "https://github.com/palmito9/Nina.ClearOMeter/blob/main/images/ClearOMeter_Sequencer.png?raw=true",
+        "AltScreenshotURL": "https://github.com/palmito9/Nina.ClearOMeter/blob/main/images/ClearOMeter_Discord.png?raw=true"
+    },
+    "Installer": {
+        "URL": "https://github.com/palmito9/Nina.ClearOMeter/releases/download/1.0.0.0/NINA.Plugin.ClearOMeter.1.0.0.0.zip",
+        "Type": "ARCHIVE",
+        "Checksum": "AA3AB48D63F8F876F6EA5A0E0E64A59242EC35AA94A86DD48DD63CBAD8C1B49A",
+        "ChecksumType": "SHA256"
+    }
+}
