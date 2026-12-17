@@ -54,7 +54,6 @@ jobs:
       - name: Push main manifest
         run: |
           curl --ssl-reqd \
-            --insecure \
             --ftp-pasv \
             --ftp-skip-pasv-ip \
             --connect-timeout 30 \
@@ -71,12 +70,10 @@ jobs:
           FTP_USER: ${{ secrets.FTP_USER }}
           FTP_PW: ${{ secrets.FTP_PW }}
           FTP_HOST: ${{ secrets.FTP_HOST }}
-          FTP_PINNED_PUBKEY: ${{ secrets.FTP_PINNED_PUBKEY }}
       
       - name: Push beta manifest
         run: |
           curl --ssl-reqd \
-            --insecure \
             --ftp-pasv \
             --ftp-skip-pasv-ip \
             --connect-timeout 30 \
@@ -93,4 +90,3 @@ jobs:
           FTP_USER: ${{ secrets.FTP_USER }}
           FTP_PW: ${{ secrets.FTP_PW }}
           FTP_HOST: ${{ secrets.FTP_HOST }}
-          FTP_PINNED_PUBKEY: ${{ secrets.FTP_PINNED_PUBKEY }}
