@@ -1,0 +1,49 @@
+{
+    "Name": "Sequencer+",
+    "Identifier": "9bb66de3-b145-433c-b07b-1c432454817a",
+    "Version": {
+        "Major": "4",
+        "Minor": "0",
+        "Patch": "0",
+        "Build": "0"
+    },
+    "Author": " Carl Björk (Elveteek Sàrl)",
+    "Homepage": "https://elveteek.ch/nina-plugins/sequencer-plus",
+    "Repository": "https://github.com/palmito9/Nina.SequencerPlus",
+    "License": "MPL-2.0",
+    "LicenseURL": "https://www.mozilla.org/en-US/MPL/2.0/",
+    "ChangelogURL": "https://github.com/palmito9/Nina.SequencerPlus/blob/refs/heads/release/nightly-3.3/CHANGELOG.md",
+    "Tags": [
+        "Sequencer",
+        "Utility",
+        "Constants",
+        "Variables",
+        "Expressions",
+        "Functions",
+        "Safety",
+        "Triggers",
+        "Interrupt",
+        "If",
+        "When",
+        "Meridian Flip"
+    ],
+    "MinimumApplicationVersion": {
+        "Major": "3",
+        "Minor": "3",
+        "Patch": "0",
+        "Build": "1069"
+    },
+    "Descriptions": {
+        "ShortDescription": "Advanced Sequencer on steroids.\nAdds conditional logic, reusable functions, arrays, and safety and custom triggers to the Advanced Sequencer of NINA 3.3, built on NINA's own variables and expressions.",
+        "LongDescription": "## This plugin contains a variety of useful instructions that enhance the power of the Advanced Sequencer.  The set of these instructions is expected to increase over time; consider them 'utility' instructions.  Many of these instructions allow you to take arbitrary sets of actions when specific circumstances arise; you specify these actions by dragging instructions into place, just as you would to create any instruction set or template.\r\n\r\n## Among the more powerful Sequencer+ instructions are When and When Becomes Unsafe, If/Then/Else, the custom triggers, and Define Function and Call Function. Sequencer+ 4 is built on the variables and expressions of NINA 3.3 and adds its own functions and values to them.\r\n\r\n## Sequencer+ 4 needs NINA 3.3. It converts Sequencer+ 3 sequences and templates when NINA 3.3 opens them. Once saved from NINA 3.3, a file can no longer be used with Sequencer+ 3, so keep a copy. The changelog lists what changed.\r\n\r\n# The documentation is on the homepage.\r\n\r\n## Comments, suggestions, bug reports, and feature requests are welcomed! You can reach me on the NINA Discord server or use the contact form at https://elveteek.ch. Please note that while I'll do my best to handle bugs, new features, and maintenance, I realistically won't have time for how-to questions — the NINA Discord community will be your best bet there.\r\n",
+        "FeaturedImageURL": "https://github.com/palmito9/Nina.SequencerPlus/blob/main/images/SequencerPlus_icon.png?raw=true",
+        "ScreenshotURL": "https://github.com/palmito9/Nina.SequencerPlus/blob/main/images/SequencerPlus_WhenUnsafe.png?raw=true",
+        "AltScreenshotURL": ""
+    },
+    "Installer": {
+        "URL": "https://github.com/palmito9/Nina.SequencerPlus/releases/download/4.0.0.0/NINA.Plugin.SequencerPlus.4.0.0.0.zip",
+        "Type": "ARCHIVE",
+        "Checksum": "AF76D1B605738D79E5EE1FB75A04DB864CB67D5C2D8A6E1F54F65F73E7C68A45",
+        "ChecksumType": "SHA256"
+    }
+}
