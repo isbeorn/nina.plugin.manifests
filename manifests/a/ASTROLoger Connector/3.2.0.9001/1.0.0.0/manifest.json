@@ -1,0 +1,36 @@
+{
+  "Name": "ASTROLoger Connector",
+  "Identifier": "9b8239e0-1bf0-4865-b3d3-3a84c42b72f6",
+  "Version": {
+    "Major": "1",
+    "Minor": "0",
+    "Patch": "0",
+    "Build": "0"
+  },
+  "Author": "Alefantes",
+  "Homepage": "https://github.com/alefantes/ASTROLoger_Releases/releases",
+  "Repository": "https://github.com/alefantes/ASTROLoger.NINA.Connector",
+  "License": "MPL-2.0",
+  "LicenseURL": "https://www.mozilla.org/en-US/MPL/2.0/",
+  "ChangelogURL": "https://github.com/alefantes/ASTROLoger.NINA.Connector/releases/tag/connector-v1.0.0.0",
+  "Tags": ["ASTROLoger", "Sessions", "Equipment"],
+  "MinimumApplicationVersion": {
+    "Major": "3",
+    "Minor": "2",
+    "Patch": "0",
+    "Build": "9001"
+  },
+  "Descriptions": {
+    "ShortDescription": "N.I.N.A. session, equipment and image snapshots for ASTROLoger",
+    "LongDescription": "Serves object sessions, exposure plans, sequence status, equipment and latest saved image metadata over HTTP for ASTROLoger to request. The server listens on the local network without authentication; use it only on trusted networks.",
+    "FeaturedImageURL": "",
+    "ScreenshotURL": "",
+    "AltScreenshotURL": ""
+  },
+  "Installer": {
+    "URL": "https://github.com/alefantes/ASTROLoger.NINA.Connector/releases/download/connector-v1.0.0.0/ASTROLoger.NINA.Connector.dll",
+    "Type": "DLL",
+    "Checksum": "5DADC3AE90BFC6ECD4A820807AADC7ED6415E56053031BA369B7214BD5B6E500",
+    "ChecksumType": "SHA256"
+  }
+}
