@@ -8,12 +8,16 @@
     "Build": "0"
   },
   "Author": "Alefantes",
-  "Homepage": "https://github.com/alefantes/ASTROLoger_Releases/releases",
+  "Homepage": "https://github.com/alefantes/ASTROLoger.NINA.Connector",
   "Repository": "https://github.com/alefantes/ASTROLoger.NINA.Connector",
   "License": "MPL-2.0",
   "LicenseURL": "https://www.mozilla.org/en-US/MPL/2.0/",
   "ChangelogURL": "https://github.com/alefantes/ASTROLoger.NINA.Connector/releases/tag/connector-v1.0.0.0",
-  "Tags": ["ASTROLoger", "Sessions", "Equipment"],
+  "Tags": [
+    "ASTROLoger",
+    "Sessions",
+    "Equipment"
+  ],
   "MinimumApplicationVersion": {
     "Major": "3",
     "Minor": "2",
@@ -22,7 +26,7 @@
   },
   "Descriptions": {
     "ShortDescription": "N.I.N.A. session, equipment and image snapshots for ASTROLoger",
-    "LongDescription": "Serves object sessions, exposure plans, sequence status, equipment and latest saved image metadata over HTTP for ASTROLoger to request. The server listens on the local network without authentication; use it only on trusted networks.",
+    "LongDescription": "Serves object sessions, exposure plans, sequence status, equipment and latest saved image metadata over HTTP for ASTROLoger to request. The server is disabled by default and listens locally unless LAN access is enabled. LAN access has no authentication; use it only on trusted networks. ASTROLoger application releases: https://github.com/alefantes/ASTROLoger_Releases/releases",
     "FeaturedImageURL": "",
     "ScreenshotURL": "",
     "AltScreenshotURL": ""
@@ -30,7 +34,7 @@
   "Installer": {
     "URL": "https://github.com/alefantes/ASTROLoger.NINA.Connector/releases/download/connector-v1.0.0.0/ASTROLoger.NINA.Connector.dll",
     "Type": "DLL",
-    "Checksum": "5DADC3AE90BFC6ECD4A820807AADC7ED6415E56053031BA369B7214BD5B6E500",
+    "Checksum": "633783A0046D9B63E76DE37E6EE384B6C819AD33127A9A02AF3245CDDAD855FF",
     "ChecksumType": "SHA256"
   }
 }
