@@ -1,0 +1,43 @@
+{
+  "Name": "Astrographer Mobile Notifications",
+  "Identifier": "4D6F8B2E-3C1A-4E7F-9B52-A0C8D3E61F94",
+  "Version": {
+    "Major": "1",
+    "Minor": "0",
+    "Patch": "0",
+    "Build": "2"
+  },
+  "Author": "Waterfall Labs",
+  "Homepage": "https://astrographer.app/apps/",
+  "Repository": "https://github.com/swaterfall/astrographer-nina-plugin",
+  "License": "MIT",
+  "LicenseURL": "https://github.com/swaterfall/astrographer-nina-plugin/blob/main/LICENSE",
+  "ChangelogURL": "https://github.com/swaterfall/astrographer-nina-plugin/blob/main/CHANGELOG.md",
+  "Tags": [
+    "Notifications",
+    "Live Activity",
+    "iPhone",
+    "Android",
+    "Apple Watch",
+    "Remote"
+  ],
+  "MinimumApplicationVersion": {
+    "Major": "3",
+    "Minor": "2",
+    "Patch": "0",
+    "Build": "9001"
+  },
+  "Descriptions": {
+    "ShortDescription": "Your imaging session live on your phone's lock screen, on iPhone and Android, and on Apple Watch, with the Astrographer app.",
+    "LongDescription": "Link NINA to your Astrographer account and follow the night from bed, with the Astrographer app for iPhone and Android.\n\n**Live on your lock screen**\n\n* iPhone: a Live Activity on the lock screen, in the Dynamic Island and on Apple Watch\n* Android: a Live Update in the status bar and on the lock screen\n* The target, frames done and to go, and the estimated end of the night\n* The filter, HFR and guiding RMS of the latest frame\n* A preview of each new frame, if you choose\n\n**Push notifications when**\n\n* Guiding is lost\n* Focus goes soft\n* An autofocus run fails\n* Conditions turn unsafe\n* The sequence stops with an error\n* NINA goes quiet: the computer, NINA or its internet may be down\n* The night is done\n\nFree. Link this install from its page under Options › Plugins › Astrographer Mobile Notifications.",
+    "FeaturedImageURL": "https://astrographer.app/static/images/app-icon.png",
+    "ScreenshotURL": "",
+    "AltScreenshotURL": ""
+  },
+  "Installer": {
+    "URL": "https://github.com/swaterfall/astrographer-nina-plugin/releases/download/v1.0.0.2/AstrographerMobileNotifications-1.0.0.2.zip",
+    "Type": "ARCHIVE",
+    "Checksum": "C5FAF5F0BEE2A24AA231AE34CD13CAB9E8259308B212EEC8E98CE0CA3CE9B1A8",
+    "ChecksumType": "SHA256"
+  }
+}
