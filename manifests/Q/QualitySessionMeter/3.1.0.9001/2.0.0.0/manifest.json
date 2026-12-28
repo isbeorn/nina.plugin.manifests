@@ -1,0 +1,44 @@
+{
+    "Name": "QualitySessionMeter",
+    "Identifier": "bf861692-b3de-4fdc-8a74-d2b97434f49d",
+    "Version": {
+        "Major": "2",
+        "Minor": "0",
+        "Patch": "0",
+        "Build": "0"
+    },
+    "Author": "astropuzzo",
+    "Homepage": "https://github.com/astropuzzo/QualitySessionMeter",
+    "Repository": "https://github.com/astropuzzo/QualitySessionMeter",
+    "License": "Apache-2.0",
+    "LicenseURL": "https://www.apache.org/licenses/LICENSE-2.0",
+    "ChangelogURL": "https://github.com/astropuzzo/QualitySessionMeter/releases",
+    "Tags": [
+        "Quality",
+        "Subframe",
+        "Guiding",
+        "Clouds",
+        "Session",
+        "Imaging",
+        "Monitoring"
+    ],
+    "MinimumApplicationVersion": {
+        "Major": "3",
+        "Minor": "1",
+        "Patch": "0",
+        "Build": "9001"
+    },
+    "Descriptions": {
+        "ShortDescription": "Tells you which LIGHT frames are worth keeping as they are saved, and why.",
+        "LongDescription": "QualitySessionMeter looks at every LIGHT frame as soon as it is saved and says whether it is worth keeping, and why. Six checks: guiding, star shape, star width, clouds and sky, halo around bright stars, and signal weight. Choose how strict it is with Tolerant, Balanced or Strict, or set every limit in Expert. Rejected files can be marked, renamed or moved, never deleted, and the panel can undo it. It can also judge a night already on disk, repeat a sequence block until enough good frames are taken, write a report for each session, and show the session on a phone with a read-only local page that is off by default.",
+        "FeaturedImageURL": "https://raw.githubusercontent.com/astropuzzo/QualitySessionMeter/main/docs/store/featured.png",
+        "ScreenshotURL": "https://raw.githubusercontent.com/astropuzzo/QualitySessionMeter/main/docs/store/nina-panel.png",
+        "AltScreenshotURL": "https://raw.githubusercontent.com/astropuzzo/QualitySessionMeter/main/docs/store/web-dashboard.png"
+    },
+    "Installer": {
+        "URL": "https://github.com/astropuzzo/QualitySessionMeter/releases/download/2.0.0.0/QualitySessionMeter.2.0.0.0.zip",
+        "Type": "ARCHIVE",
+        "Checksum": "2E9F0650C28F319E4D0E605847863B6A2B6C211C8E71CD459E4A80B61BDF7429",
+        "ChecksumType": "SHA256"
+    }
+}
