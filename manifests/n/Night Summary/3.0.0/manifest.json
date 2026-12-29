@@ -3,8 +3,8 @@
     "Identifier": "682531D1-5A23-4627-B961-0794282ECB4E",
     "Version": {
         "Major": "3",
-        "Minor": "3",
-        "Patch": "3",
+        "Minor": "4",
+        "Patch": "0",
         "Build": "0"
     },
     "Author": "Evan Pegors @sleepypuppy15",
@@ -37,9 +37,9 @@
         "AltScreenshotURL": ""
     },
     "Installer": {
-        "URL": "https://github.com/vorticose/nina.plugin.nightsummary/releases/download/v3.3.3/NINA.Plugin.NightSummary.zip",
+        "URL": "https://github.com/vorticose/nina.plugin.nightsummary/releases/download/v3.4.0/NINA.Plugin.NightSummary.zip",
         "Type": "ARCHIVE",
-        "Checksum": "206B0BF09B2F556A7E2B97ED069B0A4622F0DAF2869BBBC1E82CEB451EB7228A",
+        "Checksum": "6EE07AF311251E41B2514B2980934F967615746B8E55EDB19A3B0A35808597B0",
         "ChecksumType": "SHA256"
     }
 }
