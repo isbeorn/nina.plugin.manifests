@@ -4,14 +4,14 @@
   "Version": {
     "Major": 0,
     "Minor": 1,
-    "Patch": 0,
+    "Patch": 1,
     "Build": 0
   },
   "Author": "Jost Jahn",
   "Repository": "https://github.com/JostJahn/nina-anti-solar-target",
   "License": "MPL-2.0",
-  "LicenseURL": "https://github.com/JostJahn/nina-anti-solar-target/blob/v0.1.0.0/LICENSE",
-  "ChangelogURL": "https://github.com/JostJahn/nina-anti-solar-target/releases/tag/v0.1.0.0",
+  "LicenseURL": "https://github.com/JostJahn/nina-anti-solar-target/blob/v0.1.1.0/LICENSE",
+  "ChangelogURL": "https://github.com/JostJahn/nina-anti-solar-target/releases/tag/v0.1.1.0",
   "Tags": [
     "Advanced Sequencer",
     "Solar",
@@ -28,8 +28,8 @@
     "LongDescription": "Add Set Anti-Solar Target inside a Deep Sky Object Sequence. It finds the lowest solar altitude between the most recent sunrise and the next sunrise for the active observatory profile and sets the target to the J2000 coordinates opposite the Sun at that instant. The instruction updates the target coordinates without moving the mount. It reports an error when a daily sunrise-to-sunrise interval is unavailable."
   },
   "Installer": {
-    "URL": "https://github.com/JostJahn/nina-anti-solar-target/releases/download/v0.1.0.0/AntiSolarTarget.dll",
-    "Checksum": "df3be2c2665424aaa5b7d7a9a37db2b9eb2f238163062e17650fc511ff1b46cd",
+    "URL": "https://github.com/JostJahn/nina-anti-solar-target/releases/download/v0.1.1.0/AntiSolarTarget.dll",
+    "Checksum": "b97f366ad7c24b6bed92c26bb617ea515c9635e97f0593cbd19d1eb270913cce",
     "ChecksumType": "SHA256",
     "Type": "DLL"
   }
