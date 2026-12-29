@@ -5,7 +5,7 @@
         "Major": "1",
         "Minor": "0",
         "Patch": "0",
-        "Build": "2"
+        "Build": "3"
     },
     "Author": "Red over Blue Astronomy",
     "Homepage": "https://github.com/Red-over-Blue-Astronomy/NINA_Autoguider_Assistant_RoBA",
@@ -21,9 +21,9 @@
     ],
     "MinimumApplicationVersion": {
         "Major": "3",
-        "Minor": "0",
+        "Minor": "2",
         "Patch": "0",
-        "Build": "2001"
+        "Build": "9001"
     },
     "Descriptions": {
         "ShortDescription": "Three switches for your autoguider programs: open MetaGuide when NINA starts, close MetaGuide when NINA closes, close PHD2 when NINA closes. Only a copy that NINA itself opened is ever closed.",
@@ -33,9 +33,9 @@
         "AltScreenshotURL": ""
     },
     "Installer": {
-        "URL": "https://github.com/Red-over-Blue-Astronomy/NINA_Autoguider_Assistant_RoBA/releases/download/1.0.0.2/AutoguiderAssistant.1.0.0.2.zip",
+        "URL": "https://github.com/Red-over-Blue-Astronomy/NINA_Autoguider_Assistant_RoBA/releases/download/1.0.0.3/AutoguiderAssistant.1.0.0.3.zip",
         "Type": "ARCHIVE",
-        "Checksum": "04E9EC2ACAD405396F816AA5D070B82E6059B2F3D4A27B59F658E042F71E1368",
+        "Checksum": "9BB54299D4FB82D179C0F5497C7FA7ECD2A4BAB9675B092307C0E0BE4617CD76",
         "ChecksumType": "SHA256"
     }
 }
