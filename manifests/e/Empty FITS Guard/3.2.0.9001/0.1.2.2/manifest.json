@@ -1,0 +1,37 @@
+{
+  "Name": "Empty FITS Guard",
+  "Identifier": "96f846fc-6082-46fe-bef0-0cdc246f0d26",
+  "Version": {
+    "Major": 0,
+    "Minor": 1,
+    "Patch": 2,
+    "Build": 2
+  },
+  "Author": "Jost Jahn",
+  "Repository": "https://github.com/JostJahn/nina-empty-fits-guard",
+  "License": "MPL-2.0",
+  "LicenseURL": "https://github.com/JostJahn/nina-empty-fits-guard/blob/v0.1.2.2/LICENSE",
+  "ChangelogURL": "https://github.com/JostJahn/nina-empty-fits-guard/releases/tag/v0.1.2.2",
+  "Tags": [
+    "FITS",
+    "Imaging",
+    "Stars",
+    "Quality"
+  ],
+  "MinimumApplicationVersion": {
+    "Major": 3,
+    "Minor": 2,
+    "Patch": 0,
+    "Build": 9001
+  },
+  "Descriptions": {
+    "ShortDescription": "Checks saved FITS light frames for stars.",
+    "LongDescription": "Analyzes saved FITS light frames using the built-in N.I.N.A. star detector. Review the results in the plugin settings or configure rejection by moving or deleting files below the selected star-count threshold. Empty FITS Guard is especially useful for monitoring programs that keep taking exposures even when clouds roll in. At remote observatories, moving rejected frames out of the transfer folder before synchronization can save bandwidth and avoid unnecessary uploads."
+  },
+  "Installer": {
+    "URL": "https://github.com/JostJahn/nina-empty-fits-guard/releases/download/v0.1.2.2/NinaEmptyFits.dll",
+    "Checksum": "f7f47fa7858e3df14650603341431be0b21e62c27a794e66f460ea75f4194fb9",
+    "ChecksumType": "SHA256",
+    "Type": "DLL"
+  }
+}
