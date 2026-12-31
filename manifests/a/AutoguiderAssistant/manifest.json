@@ -1,0 +1,41 @@
+{
+    "Name": "Autoguider Assistant",
+    "Identifier": "9c387e00-432b-4060-8a27-ba93f3895c2c",
+    "Version": {
+        "Major": "1",
+        "Minor": "0",
+        "Patch": "0",
+        "Build": "3"
+    },
+    "Author": "Red over Blue Astronomy",
+    "Homepage": "https://github.com/Red-over-Blue-Astronomy/NINA_Autoguider_Assistant_RoBA",
+    "Repository": "https://github.com/Red-over-Blue-Astronomy/NINA_Autoguider_Assistant_RoBA",
+    "License": "MPL-2.0",
+    "LicenseURL": "https://www.mozilla.org/en-US/MPL/2.0/",
+    "ChangelogURL": "https://github.com/Red-over-Blue-Astronomy/NINA_Autoguider_Assistant_RoBA/blob/main/CHANGELOG.md",
+    "Tags": [
+        "Guiding",
+        "PHD2",
+        "MetaGuide",
+        "Autoguider"
+    ],
+    "MinimumApplicationVersion": {
+        "Major": "3",
+        "Minor": "2",
+        "Patch": "0",
+        "Build": "9001"
+    },
+    "Descriptions": {
+        "ShortDescription": "Three switches for your autoguider programs: open MetaGuide when NINA starts, close MetaGuide when NINA closes, close PHD2 when NINA closes. Only a copy that NINA itself opened is ever closed.",
+        "LongDescription": "Three switches on this plugin's options page, saved separately for each NINA profile. All three are off until you turn them on.\r\n\r\nOpen MetaGuide when NINA starts: NINA can not open MetaGuide by itself, so the plugin does it. If MetaGuide is already running, nothing is opened. The plugin finds MetaGuide.exe on its own; if it can not, click the location box on the options page and pick it.\r\n\r\nClose MetaGuide when NINA closes, and Close PHD2 when NINA closes: the program's window is asked to close, like clicking the X. NINA already opens PHD2 by itself, so there is no switch to open it.\r\n\r\nThe close switches only close a copy of MetaGuide or PHD2 that NINA itself opened. A copy that you opened yourself, or that was already open before NINA, is never closed. PHD2 is only closed when the PHD2 server address in the NINA profile is this computer.\r\n\r\nEverything it does is written to the NINA log with the words 'Autoguider Assistant'.",
+        "FeaturedImageURL": "https://raw.githubusercontent.com/Red-over-Blue-Astronomy/NINA_Autoguider_Assistant_RoBA/main/logo.png",
+        "ScreenshotURL": "",
+        "AltScreenshotURL": ""
+    },
+    "Installer": {
+        "URL": "https://github.com/Red-over-Blue-Astronomy/NINA_Autoguider_Assistant_RoBA/releases/download/1.0.0.3/AutoguiderAssistant.1.0.0.3.zip",
+        "Type": "ARCHIVE",
+        "Checksum": "9BB54299D4FB82D179C0F5497C7FA7ECD2A4BAB9675B092307C0E0BE4617CD76",
+        "ChecksumType": "SHA256"
+    }
+}
