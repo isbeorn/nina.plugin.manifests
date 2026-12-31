@@ -1,0 +1,52 @@
+{
+  "Name": "Unphased Nights",
+  "Identifier": "09572065-E196-4DBA-B954-48F84B351DD1",
+  "Version": {
+    "Major": "1",
+    "Minor": "11",
+    "Patch": "3",
+    "Build": "1"
+  },
+  "Author": "zakky2k",
+  "Homepage": "https://github.com/zakky2k/unphased-nina-plugin",
+  "Repository": "https://github.com/zakky2k/unphased-nina-plugin",
+  "License": "MPL-2.0",
+  "LicenseURL": "https://www.mozilla.org/en-US/MPL/2.0/",
+  "ChangelogURL": "https://github.com/zakky2k/unphased-nina-plugin/releases/download/v1.11.3.1/UnphasedNina.1.11.3.1-notes.md",
+  "Tags": [
+    "night planning",
+    "astrophotography",
+    "twilight",
+    "altitude",
+    "ephemeris",
+    "moon",
+    "lunar atlas",
+    "mars",
+    "planets",
+    "solar system",
+    "orrery",
+    "shadow transits",
+    "spacecraft",
+    "offline maps"
+  ],
+  "MinimumApplicationVersion": {
+    "Major": "3",
+    "Minor": "2",
+    "Patch": "0",
+    "Build": "9001"
+  },
+  "Descriptions": {
+    "ShortDescription": "Find the right time for your target, even when your target is the Moon. Preview the Moon and planets relative to your horizon. Explore 14 worlds offline in Atlas, or follow moons and spacecraft in the native Orrery.",
+    "LongDescription": "# Unphased Nights\nA dockable Imaging panel for N.I.N.A.\n\nRequires N.I.N.A. 3.2.0.9001 or later on Windows x64. See the release notes for this version.\n\nQualification targets include Stable 3.2 (3.2.0.9001), Beta 3.2 HF1 RC2 (3.2.1.3002), Nightly 76 (3.3.0.1076).\n\n- Night Planner shows when your target clears the horizon and how much darkness remains before moonrise.\n- View from Earth shows the tilt of a crescent or the orientation of a planet relative to your horizon.\n- The native Orrery lets you follow planets, moons and spacecraft through time.\n\nCompare twilight, solar and lunar altitude, and Moon phase on one chart to find an imaging window.\n\nChoose a date in Night Planner, then open a body to preview it at that time.\n\n## Night Planner\n\n- Plot the altitude of the Sun, Moon, planets and deep-sky targets for your location and selected dates. Compare a target's path with your local horizon.\n- Check the length of each night and the hours of astronomical darkness.\n- See when the Moon reaches its highest point and how much of its disc is illuminated.\n\n## Orrery\n\nThe Orrery runs offline in the Imaging dock without an embedded browser. It uses Vulkan by default and can start with software rendering if GPU acceleration is unavailable. Some moons and Pluto have incomplete photographic coverage.\n\n- Choose from 48 destinations. Return from Night Planner to resume with the same camera and time, paused.\n- Follow a moon around its planet or trace the paths of Voyager, Pioneer and New Horizons.\n- Zoom in on Jupiter and Saturn to see shadow transits and identify the moons casting them.\n- Adjust the time step, pause at an event and switch to Atlas to see a supported body at the same time.\n\n## Planetary Viewer\n\n- Explore 14 bodies offline. Start in View from Earth with Horizon Up, or switch to Globe to rotate a body freely.\n- Set your observing site and time to calculate the viewing angle and phase.\n- Preview the illuminated disc even when the object is below your horizon.\n- Check the disc's orientation and the object's altitude before observing.\n\nThe default package includes the Medium lunar map. Import a Mars image cache for Viking imagery. The other 12 bodies use bundled illustrations or mosaics. Venus shows clouds and Titan shows simulated haze. Use Import in the Atlas body menu to add optional image caches. Installed caches take precedence over bundled maps.\n\nSee the [image cache sources and reuse terms](https://github.com/zakky2k/unphased-plugin-caches/blob/golden-samples-v1.0.0.0/golden-samples-v1.0.0.0/SOURCES.md) or open About in the plugin options for map credits.\n\n### Lunar Atlas\n\n- Switch between a vector map and a NASA photograph with lighting and terrain shadows, and between Horizon Up and Moon North Up.\n- Zoom and pan to explore named lunar features, landing sites, and optional detailed crater outlines.\n- Inspect lunar coordinates, illumination, and phase for the selected observing time.\n- Use the vector globe and any prepared cache offline, or deploy your own maps through Unphased Atlas Cache Builder.\n\n## Display and customisation\n\nThe Display Palette control applies to Night Planner, Atlas and the Orrery.\n\n- N.I.N.A. theme - a consistent appearance with the host application.\n- Night vision - a red-toned display designed for use at the telescope.\n- High contrast - enhanced visual distinction between chart elements.\n- Customise the Sun, Moon, and horizon traces in Night Planner, or the surface, mare, overlay, and grid colours in Lunar Atlas.\n- Night Planner's glyph style adds four styles of artwork for the Sun, Moon, planets and deep-sky object types.\n\n## Observatory location\n\n- Night Planner and View from Earth use the observatory location from the active N.I.N.A. profile by default.\n- Set a manual location to plan from another site or preview the sky from there.\n\n## Astronomical calculations\n\nSolar and lunar ephemerides are calculated locally using the Astronomy Engine (CosineKitty/AstronomyEngine), based on the selected observing location.\n\n- Night Planner uses those positions to plot observing conditions.\n- Lunar Atlas uses the observing geometry to show the Moon's orientation and lighting.\n\n## Dock size\n\nUnphased Nights is designed for a larger viewport. Allow at least 640 x 400 logical pixels (DIP) for the dock itself with most groups closed. Use 1,100 x 700 or more to keep several groups open.\n\nControl groups start collapsed on first launch. Open any group to use it. Unphased restores your saved choices on subsequent launches.\n\n## Image credits\n\nOrrery textures adapted from [Solar System Scope](https://www.solarsystemscope.com/textures/) (copyright Solar System Scope) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Moon mosaics include NASA/JPL/USGS and Cassini ISS imagery (NASA/JPL/Space Science Institute). See orrery/ASSETS.md in the plugin folder for individual credits.",
+    "FeaturedImageURL": "https://raw.githubusercontent.com/zakky2k/unphased-nina-plugin/main/assets/unphased-256.png",
+    "ScreenshotURL": "",
+    "AltScreenshotURL": ""
+  },
+  "Installer": {
+    "URL": "https://github.com/zakky2k/unphased-nina-plugin/releases/download/v1.11.3.1/UnphasedNina.1.11.3.1.zip",
+    "Type": "ARCHIVE",
+    "Checksum": "19A54960182CFFF8E87451709DE63C7F5ED4E99C8CC8F39C235C6E3583177C36",
+    "ChecksumType": "SHA256"
+  },
+  "Channel": "Beta"
+}
