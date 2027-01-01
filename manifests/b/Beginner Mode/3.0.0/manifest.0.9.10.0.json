@@ -1,0 +1,41 @@
+{
+  "Name": "Beginner Mode",
+  "Identifier": "3d87e151-d363-4708-bce9-5db3356abccc",
+  "Author": "Tom S",
+  "License": "MPL-2.0",
+  "LicenseURL": "https://www.mozilla.org/en-US/MPL/2.0/",
+  "Repository": "https://github.com/TSpwn/ModeDebutant",
+  "Homepage": "https://github.com/TSpwn/ModeDebutant",
+  "ChangelogURL": "https://github.com/TSpwn/ModeDebutant/releases",
+  "Tags": [
+    "beginner",
+    "debutant",
+    "mode debutant",
+    "polar alignment",
+    "sequencer",
+    "simplifie"
+  ],
+  "Version": {
+    "Major": "0",
+    "Minor": "9",
+    "Patch": "10",
+    "Build": "0"
+  },
+  "MinimumApplicationVersion": {
+    "Major": "3",
+    "Minor": "2",
+    "Patch": "0",
+    "Build": "9001"
+  },
+  "Installer": {
+    "URL": "https://github.com/TSpwn/ModeDebutant/releases/download/v0.9.10/ModeDebutant.dll",
+    "Type": "DLL",
+    "Checksum": "42FCAF7180BA19210A3E0A01B18E3CAE7FC3EA967466BD5F466C9487E3908CF6",
+    "ChecksumType": "SHA256"
+  },
+  "Descriptions": {
+    "ShortDescription": "Astrophotography without the jargon (English / Français): one step-by-step window, from connecting the camera to your finished picture.",
+    "LongDescription": "Beginner Mode walks you through a whole night of astrophotography, one step and one big button at a time. In English or French. (Formerly \"Mode Debutant\".)\n\n1. CONNECT: camera and mount, in one button.\n2. SHARPNESS: turn the ring until the big number stops going down.\n3. ALIGNMENT (needs the Three Point Polar Alignment plugin): which bolt to turn and which way.\n4. TARGET: type a name, or ask what is good tonight from your patch of sky.\n5. PHOTOS: number of photos, exposure, start. The plugin builds a real advanced-sequencer sequence and follows it: photo count, time left, quality verdict, darks and flats, optional pause for clouds, phone alerts (ntfy).\n6. PACK UP: night report, park and disconnect. With Siril (free, optional), it also stacks the night into a finished picture (colour cameras).\n\nNight vision (whole screen in dark red) and four colour themes. Two simpler panels for the Imaging tab are included.\n\nMade for an evening next to your telescope, not for an unattended observatory: this edition does not act on safety monitors or dome shutters.\n\nDeveloped with AI assistance (Claude); maintained by the author.",
+    "FeaturedImageURL": "https://raw.githubusercontent.com/TSpwn/ModeDebutant/master/Images/logo-512.png"
+  }
+}
