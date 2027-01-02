@@ -1,0 +1,40 @@
+{
+  "Name": "Dome3D",
+  "Identifier": "dce7efdb-0ece-4abf-8021-975a3c14a36c",
+  "Version": {
+    "Major": 1,
+    "Minor": 2,
+    "Patch": 0,
+    "Build": 2
+  },
+  "MinimumApplicationVersion": {
+    "Major": 3,
+    "Minor": 0,
+    "Patch": 0,
+    "Build": 1085
+  },
+  "Author": "Andreas Schminder @adler_69",
+  "License": "GPL-3.0",
+  "LicenseURL": "https://www.gnu.org/licenses/gpl-3.0.en.html",
+  "Homepage": "https://github.com/Adler6907/NINA-Dome3D",
+  "Repository": "https://github.com/Adler6907/NINA-Dome3D",
+  "Issues": "https://github.com/Adler6907/NINA-Dome3D/issues",
+  "Tags": [
+    "Telescope",
+    "Dome",
+    "3D"
+  ],
+  "Descriptions": {
+    "ShortDescription": "Live 3D view of up to three telescopes, your mount and an optional dome or roll-off roof.",
+    "LongDescription": "IMPORTANT FOR VERSION 1.2.0.0 USERS: A direct update to 1.2.0.2 can fail because the old version holds compass PNG files open. Uninstall 1.2.0.0, restart N.I.N.A., install 1.2.0.2, then restart again. Fresh installation works without Point3D. See the project README for the one-time migration and fallback instructions.\n\nDome3D is designed as a full replacement for the Point3D imaging panel, with or without a dome. Preview your equipment offline or follow your mount in real time.\n\nPlace two telescopes side by side and mount a guide scope anywhere around either tube. Set its mounting angle and each Newtonian imaging train angle independently from 0 to 360 degrees. Adjust tube size, colour, saddle position, camera diameter and imaging train length independently. The tube gap estimate excludes cameras and focusers. It cannot verify safe clearance.\n\nChoose a straight or bent pier with a round or octagonal cross-section. The floor stays fixed. Set pier height to 0 for automatic sizing. Set polar altitude manually or use your site latitude.\n\nHover over settings for localized help. The settings page restores the expanded sections and scroll position for each loaded profile during the session.\n\nDouble-click in either view to switch between the 3D scene and telescope view. You can hide the switch in compact panels. Set the horizontal slit bottom above the rotation ring in millimetres. A connected dome adds live azimuth and shutter status. A roll-off roof can be shown instead, with adjustable building, roof and maximum opening. Adjust front transparency below the settings preview. Amber indicates opening, green indicates closing and flashing red indicates an error or unknown state. The half-open position is symbolic.\n\nBased on Point3D by Drew McDermott and Green Swamp Server by Rob Morgan. Thanks to @adler and @photon for the multi-telescope and pier features. Developed with AI assistance.",
+    "FeaturedImageURL": "https://raw.githubusercontent.com/Adler6907/NINA-Dome3D/main/Dome3D/Resources/Dome3D_Logo.png",
+    "ScreenshotURL": "https://raw.githubusercontent.com/Adler6907/NINA-Dome3D/main/docs/showcase/showcase1.png",
+    "AltScreenshotURL": "https://raw.githubusercontent.com/Adler6907/NINA-Dome3D/main/docs/showcase/showcase2.png"
+  },
+  "Installer": {
+    "URL": "https://github.com/Adler6907/NINA-Dome3D/releases/download/v1.2.0.2/Dome3D-1.2.0.2.zip",
+    "Type": "ARCHIVE",
+    "Checksum": "31F5390073E9131CCDEB4BFE151F5E2A5B3B1D64D8A3E47383A2288991B586FF",
+    "ChecksumType": "SHA256"
+  }
+}
