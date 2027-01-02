@@ -5,7 +5,7 @@
     "Major": "1",
     "Minor": "0",
     "Patch": "0",
-    "Build": "2"
+    "Build": "3"
   },
   "Author": "Waterfall Labs",
   "Homepage": "https://astrographer.app/apps/",
@@ -35,9 +35,9 @@
     "AltScreenshotURL": ""
   },
   "Installer": {
-    "URL": "https://github.com/swaterfall/astrographer-nina-plugin/releases/download/v1.0.0.2/AstrographerMobileNotifications-1.0.0.2.zip",
+    "URL": "https://github.com/swaterfall/astrographer-nina-plugin/releases/download/v1.0.0.3/AstrographerMobileNotifications-1.0.0.3.zip",
     "Type": "ARCHIVE",
-    "Checksum": "C5FAF5F0BEE2A24AA231AE34CD13CAB9E8259308B212EEC8E98CE0CA3CE9B1A8",
+    "Checksum": "9CDAE585F7CC12AEE0D74D42EADC18B45129A216B562EB47AB78FC1446278B0D",
     "ChecksumType": "SHA256"
   }
 }
