@@ -1,0 +1,42 @@
+{
+    "Name": "Pomfret Astro Network",
+    "Identifier": "8a4f2b91-3c0d-4e2a-9b51-7f1d8e6c5a42",
+    "Version": {
+        "Major": 3,
+        "Minor": 0,
+        "Patch": 0,
+        "Build": 0
+    },
+    "Author": "Pomfret Astro",
+    "Homepage": "https://www.pomfretastro.org",
+    "Repository": "https://github.com/QimingTian/Pomfret-Astro-Website",
+    "License": "MIT",
+    "LicenseURL": "https://opensource.org/licenses/MIT",
+    "ChangelogURL": "https://github.com/QimingTian/Pomfret-Astro-Website/blob/main/nina-plugins/CHANGELOG.md",
+    "Tags": [
+        "Telescope",
+        "Mount",
+        "Pointing",
+        "SafetyMonitor",
+        "Dome",
+        "Telemetry",
+        "Sequence",
+        "Pomfret"
+    ],
+    "MinimumApplicationVersion": {
+        "Major": 3,
+        "Minor": 0,
+        "Patch": 0,
+        "Build": 9001
+    },
+    "Descriptions": {
+        "ShortDescription": "Runs a sequence while NINA stays open, and reports telescope, safety monitor, and dome status to the Pomfret Astro website.",
+        "LongDescription": "Pomfret Astro Network is the NINA plugin used by observatories on the Pomfret Astro website.\n\nNINA stays open between sequences. The observatory computer talks to this plugin on the same machine. It can load a sequence, start it, stop it, and, while the sequence is still imaging, raise or lower an unfinished exposure count. A lowered count never goes below the frames already taken.\n\nWhen status posting is on, the plugin sends the telescope pointing to the website. If the observatory has a safety monitor or a dome, those readings can be included in the same post. At night the post repeats every 2 seconds. By day it repeats every 20 minutes.\n\nAfter installing, open Options, then Plugins, then Pomfret Astro Network. Enter the website address, the shared secret, and the station ID. Leave the station ID empty for Pomfret. Another site enters its site name. Leave the local control port at 18765 unless that port is already in use.\n\nThe source and the setup notes are in the repository under nina-plugins."
+    },
+    "Installer": {
+        "URL": "https://github.com/QimingTian/Pomfret-Astro-Website/releases/download/plugin-v3.0.0.0/PomfretAstro.Network.3.0.0.0.zip",
+        "Type": "ARCHIVE",
+        "Checksum": "3510A0317AD58A01EAFEC49128FEF7206B140C5570268F4D1BEA162D0968A0BA",
+        "ChecksumType": "SHA256"
+    }
+}
